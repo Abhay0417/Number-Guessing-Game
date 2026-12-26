@@ -1,0 +1,85 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Game box */
+.game-container {
+    background-color: white;
+
+    width: 400px;
+    padding: 35px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Main heading */
+h1 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+input {
+    width: 100%;
+    padding: 12px;
+
+    border: 2px solid #ddd;
+    border-radius: 8px;
+
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #667eea;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    margin-bottom: 12px;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #4c5fd5;
+}
+
+/* Game message */
+h3 {
+    color: #333;
+    margin: 15px 0;
+}
